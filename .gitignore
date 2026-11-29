@@ -1,0 +1,12 @@
+# Competition data: ignore everything in data/ except the download script
+data/*
+!data/ImportData.py
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# Secrets
+kaggle.json
+.env
