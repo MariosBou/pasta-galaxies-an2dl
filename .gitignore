@@ -21,3 +21,8 @@ kaggle.json
 
 #Microsoft stuff
 Microsoft/*
+
+lectures/*
+
+notebooks/colab/
+notebooks/kaggle/
