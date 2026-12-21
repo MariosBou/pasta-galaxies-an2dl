@@ -1,10 +1,25 @@
-kagglehub
-python-dotenv
+# Core
 numpy
 pandas
+scipy
+scikit-learn
 matplotlib
 seaborn
 pillow
-scikit-learn
-jupyter
 opencv-python
+tqdm
+jupyter
+python-dotenv
+
+# Data download
+kagglehub
+
+# Deep learning
+torch
+torchvision
+timm
+
+# Google Drive sync (only needed by the Kaggle/Colab 5-fold notebooks 22-23)
+google-api-python-client
+google-auth
+google-auth-oauthlib

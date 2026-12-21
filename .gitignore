@@ -1,6 +1,6 @@
 # Competition data (keep only the download script)
 data/*
-!data/ImportData.py
+!data/importData.py
 
 # Python cache
 __pycache__/
@@ -27,3 +27,12 @@ lectures/*
 notebooks/colab/
 notebooks/kaggle/
 notebooks/mustafa's_notebooks/
+
+# Model weights and predictions
+*.pt
+*.pth
+*.npy
+*.ckpt
+
+# Credentials
+kgout_token.json
